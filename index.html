@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#eef3f8" />
+  <title>志木市デジタル回覧板・志木市役所AIコンシェルジュ</title>
+  <style>
+    :root{
+      --bg:#eef3f8;
+      --card:#ffffff;
+      --line:#d9e2ec;
+      --shadow:0 8px 24px rgba(0,0,0,.08);
+      --radius:24px;
+    }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    html,body{
+      margin:0;
+      padding:0;
+      width:100%;
+      min-height:100%;
+      background:var(--bg);
+      font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+    }
+
+    body{
+      padding:0;
+    }
+
+    .shell{
+      width:100%;
+      max-width:980px;
+      margin:0 auto;
+    }
+
+    .frame-card{
+      background:var(--card);
+      border:2px solid var(--line);
+      border-radius:28px;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+
+    .frame-body{
+      padding:0;
+      background:var(--bg);
+    }
+
+    iframe{
+      display:block;
+      width:100%;
+      height:100vh;
+      min-height:100vh;
+      border:none;
+      border-radius:0;
+      background:var(--bg);
+    }
+
+    @media (max-width:640px){
+      .shell{
+        max-width:none;
+      }
+
+      .frame-card{
+        border:none;
+        border-radius:0;
+        box-shadow:none;
+        background:transparent;
+      }
+
+      .frame-body{
+        background:transparent;
+      }
+
+      iframe{
+        height:100vh;
+        min-height:100vh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <section class="frame-card">
+      <div class="frame-body">
+        <iframe
+          src="https://script.google.com/macros/s/AKfycbyWFgu905QjE3l25754CrD-XQaQsFBC4-InaqEHTwm2PCKeOmG3QZ-NReUTzvQX_dpc/exec"
+          title="志木市デジタル回覧板・志木市役所AIコンシェルジュ"
+          loading="eager"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
